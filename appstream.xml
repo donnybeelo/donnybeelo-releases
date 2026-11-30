@@ -109,19 +109,12 @@
       </ul>
     </description>
     <description>
-      <p>
-      Convey is an email application built around conversations, for
-      the GNOME desktop. It allows you to read, find and send email
-      with a straightforward, modern interface.
-    </p>
-      <p>
-      Conversations allow you to read a complete discussion without
-      having to find and click from message to message.
-    </p>
-      <p>
-      Convey is a fork of Geary, originally developed by the Geary
-      Development Team and the Software Freedom Conservancy.
-    </p>
+      <p>Convey is an email application built around conversations, for the GNOME desktop. It allows
+      you to read, find and send email with a straightforward, modern interface.</p>
+      <p>Conversations allow you to read a complete discussion without having to find and click from
+      message to message.</p>
+      <p>Convey is a fork of Geary, originally developed by the Geary Development Team and the Software
+      Freedom Conservancy.</p>
       <p>Convey’s features include:</p>
       <ul>
         <li>Quick email account setup</li>
@@ -133,7 +126,8 @@
       </ul>
     </description>
     <description xml:lang="ca">
-      <p>Les converses us permeten llegir una conversa completa sense haver de buscar i fer clic de missatge en missatge.</p>
+      <p>Les converses us permeten llegir una conversa completa sense haver de buscar i fer clic de missatge
+      en missatge.</p>
       <p>Les característiques de Convey inclouen:</p>
       <ul>
         <li>Configuració ràpida de comptes de correu electrònic</li>
@@ -145,8 +139,10 @@
       </ul>
     </description>
     <description xml:lang="cs">
-      <p>Convey je poštovní aplikace pro uživatelské prostředí GNOME, která se soustředí na konverzace jako celek. Umožňuje číst, vyhledávat a odesílat e-maily v přímočarém a moderním prostředí.</p>
-      <p>Díky zaměření na konverzace můžete číst ucelené diskuze bez nutnosti vyhledávat jednotlivé navazující zprávy a klikat na ně.</p>
+      <p>Convey je poštovní aplikace pro uživatelské prostředí GNOME, která se soustředí na konverzace
+      jako celek. Umožňuje číst, vyhledávat a odesílat e-maily v přímočarém a moderním prostředí.</p>
+      <p>Díky zaměření na konverzace můžete číst ucelené diskuze bez nutnosti vyhledávat jednotlivé navazující
+      zprávy a klikat na ně.</p>
       <p>Mezi funkcemi aplikace Convey najdete:</p>
       <ul>
         <li>Rychlé nastavení poštovního účtu</li>
@@ -158,7 +154,8 @@
       </ul>
     </description>
     <description xml:lang="da">
-      <p>Convey er et lille e-mailprogram til GNOME-skrivebordet, som er bygget op omkring samtaler. Det lader dig læse, finde og sende e-mail via en enkel, moderne brugerflade.</p>
+      <p>Convey er et lille e-mailprogram til GNOME-skrivebordet, som er bygget op omkring samtaler.
+      Det lader dig læse, finde og sende e-mail via en enkel, moderne brugerflade.</p>
       <p>Samtaler lader dig læse en hel samtale uden at skulle finde hver enkelt besked frem én ad gangen.</p>
       <p>Convey tilbyder:</p>
       <ul>
@@ -171,8 +168,10 @@
       </ul>
     </description>
     <description xml:lang="de">
-      <p>Convey ist ein E-Mail-Programm für GNOME mit Fokus auf Konversationen. Es ermöglicht das einfache Lesen, Finden und Schreiben von E-Mails in einer übersichtlichen und modernen Benutzeroberfläche.</p>
-      <p>Konversationen ermöglichen das Lesen eines gesamten Diskussionsstrangs, ohne Nachrichten einzeln suchen zu müssen.</p>
+      <p>Convey ist ein E-Mail-Programm für GNOME mit Fokus auf Konversationen. Es ermöglicht das einfache
+      Lesen, Finden und Schreiben von E-Mails in einer übersichtlichen und modernen Benutzeroberfläche.</p>
+      <p>Konversationen ermöglichen das Lesen eines gesamten Diskussionsstrangs, ohne Nachrichten einzeln
+      suchen zu müssen.</p>
       <p>Funktionen von Convey umfassen:</p>
       <ul>
         <li>Schnelle Konto-Einrichtung</li>
@@ -184,8 +183,11 @@
       </ul>
     </description>
     <description xml:lang="el">
-      <p>Το Convey είναι μια εφαρμογή ηλεκτρονικού ταχυδρομείου που βασίζεται σε συνομιλίες για την επιφάνεια εργασίας GNOME. Σας επιτρέπει να διαβάζετε, να βρίσκετε και να στέλνετε μηνύματα ηλεκτρονικού ταχυδρομείου με μια απλή, σύγχρονη διεπαφή.</p>
-      <p>Οι συνομιλίες σάς επιτρέπουν να διαβάσετε μια πλήρη συζήτηση χωρίς να χρειαστεί να βρείτε και να κάνετε κλικ από μήνυμα σε μήνυμα.</p>
+      <p>Το Convey είναι μια εφαρμογή ηλεκτρονικού ταχυδρομείου που βασίζεται σε συνομιλίες για την επιφάνεια
+      εργασίας GNOME. Σας επιτρέπει να διαβάζετε, να βρίσκετε και να στέλνετε μηνύματα ηλεκτρονικού ταχυδρομείου
+      με μια απλή, σύγχρονη διεπαφή.</p>
+      <p>Οι συνομιλίες σάς επιτρέπουν να διαβάσετε μια πλήρη συζήτηση χωρίς να χρειαστεί να βρείτε και
+      να κάνετε κλικ από μήνυμα σε μήνυμα.</p>
       <p>Τα χαρακτηριστικά του Convey περιλαμβάνουν:</p>
       <ul>
         <li>Γρήγορη ρύθμιση λογαριασμού ηλεκτρονικού ταχυδρομείου</li>
@@ -197,8 +199,10 @@
       </ul>
     </description>
     <description xml:lang="en-GB">
-      <p>Convey is an email application built around conversations, for the GNOME desktop. It allows you to read, find and send email with a straightforward, modern interface.</p>
-      <p>Conversations allow you to read a complete discussion without having to find and click from message to message.</p>
+      <p>Convey is an email application built around conversations, for the GNOME desktop. It allows
+      you to read, find and send email with a straightforward, modern interface.</p>
+      <p>Conversations allow you to read a complete discussion without having to find and click from
+      message to message.</p>
       <p>Convey’s features include:</p>
       <ul>
         <li>Quick email account setup</li>
@@ -210,7 +214,8 @@
       </ul>
     </description>
     <description xml:lang="es">
-      <p>Las conversaciones le permiten leer un hilo completo si tener que buscar y pulsa cada mensaje individual.</p>
+      <p>Las conversaciones le permiten leer un hilo completo si tener que buscar y pulsa cada mensaje
+      individual.</p>
       <p>Entre las características de Convey se incluyen:</p>
       <ul>
         <li>Configuración rápida de la cuenta de correo</li>
@@ -222,7 +227,8 @@
       </ul>
     </description>
     <description xml:lang="eu">
-      <p>Berriketak erabilita, eztabaida osoak irakur daitezke mezu batetik hurrengora jauzi egin behar izan gabe.</p>
+      <p>Berriketak erabilita, eztabaida osoak irakur daitezke mezu batetik hurrengora jauzi egin behar
+      izan gabe.</p>
       <p>Convey-ren eginbide nagusiak honakoak dira:</p>
       <ul>
         <li>Posta-kontuen konfigurazio azkarra</li>
@@ -234,7 +240,8 @@
       </ul>
     </description>
     <description xml:lang="fa">
-      <p>گیری برنامهٔ رایانامه‌ای ساخته برای میزکار گنوم حول گفت‌وگوست. این برنامه می‌گذارد رایانامه‌ها را با رابطی ساده و نوین خوانده، جسته و بفرستید.</p>
+      <p>گیری برنامهٔ رایانامه‌ای ساخته برای میزکار گنوم حول گفت‌وگوست. این برنامه می‌گذارد رایانامه‌ها
+      را با رابطی ساده و نوین خوانده، جسته و بفرستید.</p>
       <p>گفت‌وگوها می‌گذارد بحثی را بدون نیاز به یافتن و کلیک پیام به پیام بخوانید.</p>
       <p>ویژگی‌های گیری شامل:</p>
       <ul>
@@ -247,8 +254,10 @@
       </ul>
     </description>
     <description xml:lang="fi">
-      <p>Convey on keskustelujen ympärille rakennettu sähköpostisovellus Gnome-työpöydälle. Sen avulla voit lukea, etsiä ja lähettää sähköpostia modernin käyttöliittymän kautta.</p>
-      <p>Keskusteluiden avulla voit lukea koko viestiketjun ilman, että joudut napsauttamaan viestistä toiseen itse.</p>
+      <p>Convey on keskustelujen ympärille rakennettu sähköpostisovellus Gnome-työpöydälle. Sen avulla
+      voit lukea, etsiä ja lähettää sähköpostia modernin käyttöliittymän kautta.</p>
+      <p>Keskusteluiden avulla voit lukea koko viestiketjun ilman, että joudut napsauttamaan viestistä
+      toiseen itse.</p>
       <p>Conveyn ominaisuuksiin kuuluu muun muassa:</p>
       <ul>
         <li>Nopea sähköpostitilin asetusten teko</li>
@@ -260,9 +269,12 @@
       </ul>
     </description>
     <description xml:lang="fr">
-      <p>Convey est une application de messagerie construite autour de conversations, pour le bureau GNOME. Elle permet de lire, rechercher et envoyer des courriels de façon simple, avec une interface élégante.</p>
+      <p>Convey est une application de messagerie construite autour de conversations, pour le bureau
+      GNOME. Elle permet de lire, rechercher et envoyer des courriels de façon simple, avec une interface
+      élégante.</p>
       <p>Les conversations permettent de lire les échanges sans avoir à naviguer d’un message à un autre.</p>
-      <p>Convey est un fork de Geary, développé à l’origine par l’équipe de développement de Geary et la Software Freedom Conservancy.</p>
+      <p>Convey est un fork de Geary, développé à l’origine par l’équipe de développement de Geary et
+      la Software Freedom Conservancy.</p>
       <p>Convey intègre les fonctionnalités suivantes :</p>
       <ul>
         <li>Configuration rapide du compte de messagerie</li>
@@ -274,7 +286,8 @@
       </ul>
     </description>
     <description xml:lang="fur">
-      <p>Lis conversazions ti permetin di lei une discussion complete cence vê di cjatâ e fâ clic di messaç in messaç.</p>
+      <p>Lis conversazions ti permetin di lei une discussion complete cence vê di cjatâ e fâ clic di
+      messaç in messaç.</p>
       <p>Lis funzionalitâts di Convey a includin:</p>
       <ul>
         <li>Configurazion rapide dal account e-mail</li>
@@ -286,7 +299,8 @@
       </ul>
     </description>
     <description xml:lang="gl">
-      <p>Convey é unha aplicación de correo-e construída ao redor das conversas, feita para o escritorio GNOME 3. Permítelle ler, buscar e enviar correos de forma rápida e nunha interface moderna.</p>
+      <p>Convey é unha aplicación de correo-e construída ao redor das conversas, feita para o escritorio
+      GNOME 3. Permítelle ler, buscar e enviar correos de forma rápida e nunha interface moderna.</p>
       <p>As conversas permítenlle ler unha discusión completa sen ter que buscar e premer cada mensaxe.</p>
       <p>Entre as características de Convey están:</p>
       <ul>
@@ -299,7 +313,8 @@
       </ul>
     </description>
     <description xml:lang="he">
-      <p>‏Convey הוא יישם דוא״ל הבנוי סביב תכתובות, עבור שולחן העבודה GNOME. הוא מאפשר לקרוא, למצוא ולשלוח דוא״ל עם ממשק חדיש ופשוט.</p>
+      <p>‏Convey הוא יישם דוא״ל הבנוי סביב תכתובות, עבור שולחן העבודה GNOME. הוא מאפשר לקרוא, למצוא ולשלוח
+      דוא״ל עם ממשק חדיש ופשוט.</p>
       <p>תכתובות מאפשר לך לקרוא דיון שלם ללא הצורך למצוא וללחוץ מהודעה להודעה.</p>
       <p>תכונות Convey כוללות:</p>
       <ul>
@@ -312,7 +327,8 @@
       </ul>
     </description>
     <description xml:lang="hr">
-      <p>Razgovori vam omogućuju čitanje potpune rasprave bez potrebe za pronalaženjem i klikanjem iz poruke u poruku.</p>
+      <p>Razgovori vam omogućuju čitanje potpune rasprave bez potrebe za pronalaženjem i klikanjem iz
+      poruke u poruku.</p>
       <p>Conveyjeve značajke uključuju:</p>
       <ul>
         <li>Brzo podešavanje računa e-pošte</li>
@@ -324,8 +340,10 @@
       </ul>
     </description>
     <description xml:lang="hu">
-      <p>A Convey egy e-mail alkalmazás, amely a társalgások köré szerveződik, és a GNOME asztalhoz készült. Segítségével e-maileket olvashat, kereshet és küldhet egy lényegre törő és modern felületen.</p>
-      <p>A társalgások segítségével teljes beszélgetéseket olvashat el anélkül, hogy egyesével végig kellene kattintania a leveleken.</p>
+      <p>A Convey egy e-mail alkalmazás, amely a társalgások köré szerveződik, és a GNOME asztalhoz készült.
+      Segítségével e-maileket olvashat, kereshet és küldhet egy lényegre törő és modern felületen.</p>
+      <p>A társalgások segítségével teljes beszélgetéseket olvashat el anélkül, hogy egyesével végig
+      kellene kattintania a leveleken.</p>
       <p>A Convey néhány funkciója:</p>
       <ul>
         <li>Gyors e-mailfiók beállítás</li>
@@ -337,8 +355,10 @@
       </ul>
     </description>
     <description xml:lang="id">
-      <p>Convey adalah aplikasi surel yang dibangun di sekitar percakapan, bagi desktop GNOME. Memungkinkan Anda membaca, mencari, dan mengirim surel dengan antar muka yang modern, mudah.</p>
-      <p>Percakapan memungkinkan Anda membaca diskusi lengkap tanpa perlu mencari dan mengklik dari pesan ke pesan.</p>
+      <p>Convey adalah aplikasi surel yang dibangun di sekitar percakapan, bagi desktop GNOME. Memungkinkan
+      Anda membaca, mencari, dan mengirim surel dengan antar muka yang modern, mudah.</p>
+      <p>Percakapan memungkinkan Anda membaca diskusi lengkap tanpa perlu mencari dan mengklik dari pesan
+      ke pesan.</p>
       <p>Fitur Convey termasuk:</p>
       <ul>
         <li>Penyiapan akun surel cepat</li>
@@ -350,8 +370,10 @@
       </ul>
     </description>
     <description xml:lang="it">
-      <p>Convey è un&apos;applicazione di posta elettronica basata sulle conversazioni, per l&apos;ambiente desktop GNOME. Permette di leggere, trovare e inviare email con un&apos;interfaccia semplice e moderna.</p>
-      <p>Le conversazioni permettono di leggere un&apos;intera discussione senza dover cercare e fare clic su ogni messaggio.</p>
+      <p>Convey è un&apos;applicazione di posta elettronica basata sulle conversazioni, per l&apos;ambiente desktop
+      GNOME. Permette di leggere, trovare e inviare email con un&apos;interfaccia semplice e moderna.</p>
+      <p>Le conversazioni permettono di leggere un&apos;intera discussione senza dover cercare e fare clic
+      su ogni messaggio.</p>
       <p>Le funzionalità di Convey comprendono:</p>
       <ul>
         <li>Rapida configurazione dell&apos;account di posta</li>
@@ -382,8 +404,10 @@
       </ul>
     </description>
     <description xml:lang="kk-Cyrl">
-      <p>Convey - бұл сөйлесулер негізінде жасалған эл. пошта қолданбасы, GNOME жұмыс үстелі үшін арналған. Оның көмегімен тура, замануи интерфейсін қолданып, эл. поштаны оқу, табу және жіберуге болады.</p>
-      <p>Сөйлесулер көмегімен сіз талқылауды толығымен оқи аласыз, бір хаттан екінші хатқа іздеп, шертуді орындамай-ақ.</p>
+      <p>Convey - бұл сөйлесулер негізінде жасалған эл. пошта қолданбасы, GNOME жұмыс үстелі үшін арналған.
+      Оның көмегімен тура, замануи интерфейсін қолданып, эл. поштаны оқу, табу және жіберуге болады.</p>
+      <p>Сөйлесулер көмегімен сіз талқылауды толығымен оқи аласыз, бір хаттан екінші хатқа іздеп, шертуді
+      орындамай-ақ.</p>
       <p>Convey мүмкіндіктерінің ішінде:</p>
       <ul>
         <li>Эл. пошта тіркелгісін жылдам баптау</li>
@@ -418,8 +442,10 @@
       </ul>
     </description>
     <description xml:lang="nl">
-      <p>Convey is een e-mailtoepassing die draait om gesprekken, voor de GNOME-bureaubladomgeving. Via de duidelijke, moderne interface kunt u e-mails lezen, zoeken en verzenden.</p>
-      <p>Met gesprekken kunt u een volledige discussie lezen zonder te hoeven zoeken of van bericht naar bericht te hoeven klikken.</p>
+      <p>Convey is een e-mailtoepassing die draait om gesprekken, voor de GNOME-bureaubladomgeving. Via
+      de duidelijke, moderne interface kunt u e-mails lezen, zoeken en verzenden.</p>
+      <p>Met gesprekken kunt u een volledige discussie lezen zonder te hoeven zoeken of van bericht naar
+      bericht te hoeven klikken.</p>
       <p>Functies van Convey zijn:</p>
       <ul>
         <li>Snel instellen van e-mailaccount</li>
@@ -431,8 +457,10 @@
       </ul>
     </description>
     <description xml:lang="pl">
-      <p>Convey to nowoczesny klient poczty dla środowiska GNOME zbudowany wokół wątków. Umożliwia czytanie, wyszukiwanie i wysyłanie wiadomości za pomocą prostego, nowoczesnego interfejsu.</p>
-      <p>Wątki umożliwiają czytanie pełnych dyskusji bez potrzeby wyszukiwania i klikania poszczególnych wiadomości.</p>
+      <p>Convey to nowoczesny klient poczty dla środowiska GNOME zbudowany wokół wątków. Umożliwia czytanie,
+      wyszukiwanie i wysyłanie wiadomości za pomocą prostego, nowoczesnego interfejsu.</p>
+      <p>Wątki umożliwiają czytanie pełnych dyskusji bez potrzeby wyszukiwania i klikania poszczególnych
+      wiadomości.</p>
       <p>Funkcje programu Convey:</p>
       <ul>
         <li>Szybkie ustawianie konta poczty</li>
@@ -444,8 +472,11 @@
       </ul>
     </description>
     <description xml:lang="pt">
-      <p>O Convey é uma aplicação de correio eletrónico criada em torno de conversas, para o ambiente de trabalho GNOME. Permite-lhe ler, encontrar e enviar correio eletrónico com uma interface simples e moderna.</p>
-      <p>As Conversas permitem-lhe ler uma discussão inteira sem ter de encontrar todas as mensagens e navegar entre elas.</p>
+      <p>O Convey é uma aplicação de correio eletrónico criada em torno de conversas, para o ambiente
+      de trabalho GNOME. Permite-lhe ler, encontrar e enviar correio eletrónico com uma interface simples
+      e moderna.</p>
+      <p>As Conversas permitem-lhe ler uma discussão inteira sem ter de encontrar todas as mensagens
+      e navegar entre elas.</p>
       <p>As funcionalidades do Convey incluem:</p>
       <ul>
         <li>Configuração rápida de contas de correio eletrónico</li>
@@ -457,8 +488,10 @@
       </ul>
     </description>
     <description xml:lang="pt-BR">
-      <p>Convey é um aplicativo de e-mail construído em conversas, para o ambiente do GNOME. Ele permite que você leia, localize e envie e-mail com uma interface simples e moderna.</p>
-      <p>As conversas permitem que você leia uma discussão completa sem ter que procurar e clicar de mensagem em mensagem.</p>
+      <p>Convey é um aplicativo de e-mail construído em conversas, para o ambiente do GNOME. Ele permite
+      que você leia, localize e envie e-mail com uma interface simples e moderna.</p>
+      <p>As conversas permitem que você leia uma discussão completa sem ter que procurar e clicar de
+      mensagem em mensagem.</p>
       <p>Os recursos do Convey incluem:</p>
       <ul>
         <li>Configuração rápida de conta de e-mail</li>
@@ -470,8 +503,10 @@
       </ul>
     </description>
     <description xml:lang="ro">
-      <p>Convey este o aplicație de e-mail construită în jurul conversațiilor, pentru desktopul GNOME. Vă permite să citiți, să găsiți și să trimiteți e-mailuri cu o interfață simplă și modernă.</p>
-      <p>Conversațiile vă permit să citiți o discuție completă fără a trebui să căutați și să navigați de la mesaj la mesaj.</p>
+      <p>Convey este o aplicație de e-mail construită în jurul conversațiilor, pentru desktopul GNOME.
+      Vă permite să citiți, să găsiți și să trimiteți e-mailuri cu o interfață simplă și modernă.</p>
+      <p>Conversațiile vă permit să citiți o discuție completă fără a trebui să căutați și să navigați
+      de la mesaj la mesaj.</p>
       <p>Funcționalitățile lui Convey includ:</p>
       <ul>
         <li>Configurare rapidă a contului de email</li>
@@ -483,8 +518,10 @@
       </ul>
     </description>
     <description xml:lang="ru">
-      <p>Convey — приложение эл. почты для рабочего стола GNOME, построенное по принципу обмена сообщениями — беседами. Позволяет читать, находить и отправлять эл. почту с простым, современным интерфейсом.</p>
-      <p>Беседы позволяют читать переписку целиком без необходимости искать и переходить от сообщения к сообщению.</p>
+      <p>Convey — приложение эл. почты для рабочего стола GNOME, построенное по принципу обмена сообщениями
+      — беседами. Позволяет читать, находить и отправлять эл. почту с простым, современным интерфейсом.</p>
+      <p>Беседы позволяют читать переписку целиком без необходимости искать и переходить от сообщения
+      к сообщению.</p>
       <p>К функциям Convey относятся:</p>
       <ul>
         <li>Быстрая настройка учётной записи эл. почты</li>
@@ -496,7 +533,8 @@
       </ul>
     </description>
     <description xml:lang="sk">
-      <p>Rozhovory vám umožňujú prečítať kompletnú diskusiu bez nutnosti vyhľadania a klikania zo správy na správu.</p>
+      <p>Rozhovory vám umožňujú prečítať kompletnú diskusiu bez nutnosti vyhľadania a klikania zo správy
+      na správu.</p>
       <p>Funkcie aplikácie Convey zahŕňajú:</p>
       <ul>
         <li>Rýchle nastavenie emailového účtu</li>
@@ -508,7 +546,8 @@
       </ul>
     </description>
     <description xml:lang="sl">
-      <p>Program Convey je odjemalec elektronske pošte za namizje GNOME, zasnovan za napredno zlaganja pogovorov. Omogoča branje, iskanje in pošiljanje sporočil v preglednem modernem vmesniku.</p>
+      <p>Program Convey je odjemalec elektronske pošte za namizje GNOME, zasnovan za napredno zlaganja
+      pogovorov. Omogoča branje, iskanje in pošiljanje sporočil v preglednem modernem vmesniku.</p>
       <p>Sistem pogovorov omogoča branje niza sporočil brez odvečnega klikanja med sporočili.</p>
       <p>Program Convey omogoča:</p>
       <ul>
@@ -521,8 +560,10 @@
       </ul>
     </description>
     <description xml:lang="sr-Cyrl">
-      <p>Гери је програм за е-пошту заснован на разговорима, намењен Гномовој радној површи. Омогућава вам да читате, проналазите и шаљете е-пошту кроз једноставно, савремено прочеље.</p>
-      <p>Преписке вам омогућавају да прочитате читав разговор а да не морате да тражите и кликате од поруке до поруке.</p>
+      <p>Гери је програм за е-пошту заснован на разговорима, намењен Гномовој радној површи. Омогућава
+      вам да читате, проналазите и шаљете е-пошту кроз једноставно, савремено прочеље.</p>
+      <p>Преписке вам омогућавају да прочитате читав разговор а да не морате да тражите и кликате од
+      поруке до поруке.</p>
       <p>У Геријеве функције спадају:</p>
       <ul>
         <li>Брзо подешавање налога е-поште</li>
@@ -534,7 +575,8 @@
       </ul>
     </description>
     <description xml:lang="sr-Latn">
-      <p>Razgovori vam omogućavaju da pročitate čitav razgovor a da ne morate da tražite i klikate od poruke do poruke.</p>
+      <p>Razgovori vam omogućavaju da pročitate čitav razgovor a da ne morate da tražite i klikate od
+      poruke do poruke.</p>
       <p>U Gerijeve funkcije spadaju:</p>
       <ul>
         <li>Brzo podešavanje naloga e-pošte</li>
@@ -546,8 +588,10 @@
       </ul>
     </description>
     <description xml:lang="sv">
-      <p>Convey är ett e-postprogram byggt kring konversationer för GNOME-skrivbordet. Det låter dig läsa, söka och sända e-post med ett enkelt modernt gränssnitt.</p>
-      <p>Konversationer låter dig läsa en fullständig diskussion utan att behöva hitta och klicka från meddelande till meddelande.</p>
+      <p>Convey är ett e-postprogram byggt kring konversationer för GNOME-skrivbordet. Det låter dig
+      läsa, söka och sända e-post med ett enkelt modernt gränssnitt.</p>
+      <p>Konversationer låter dig läsa en fullständig diskussion utan att behöva hitta och klicka från
+      meddelande till meddelande.</p>
       <p>Conveys egenskaper omfattar:</p>
       <ul>
         <li>Snabb inställning av e-postkonto</li>
@@ -559,8 +603,10 @@
       </ul>
     </description>
     <description xml:lang="tr">
-      <p>Convey, GNOME masaüstü için konuşmalar etrafında inşa edilmiş bir e-posta uygulamasıdır. Dolambaçsız çağdaş bir arayüzle e-posta okumanızı, bulmanızı ve göndermenizi sağlar.</p>
-      <p>Konuşmalar, arayıp bulmanızı ve iletiden iletiye tıklamanızı gerektirmeden tüm tartışmayı okumanızı sağlar.</p>
+      <p>Convey, GNOME masaüstü için konuşmalar etrafında inşa edilmiş bir e-posta uygulamasıdır. Dolambaçsız
+      çağdaş bir arayüzle e-posta okumanızı, bulmanızı ve göndermenizi sağlar.</p>
+      <p>Konuşmalar, arayıp bulmanızı ve iletiden iletiye tıklamanızı gerektirmeden tüm tartışmayı okumanızı
+      sağlar.</p>
       <p>Convey’nin özellikleri şunlardır:</p>
       <ul>
         <li>Hızlı e-posta hesabı kurulumu</li>
@@ -572,14 +618,18 @@
       </ul>
     </description>
     <description xml:lang="uk">
-      <p>Convey — програма для роботи з електронною поштою, базовою концепцією якої є «спілкування». Програму призначено для стільничного середовища GNOME. Вона надає вам змогу читати, шукати та надсилати електронну пошту. Інтерфейс програми є простим і сучасним.</p>
-      <p>За допомогою можливості «спілкування» ви можете читати усе обговорення певного питання без потреби у пересуванні між його окремими повідомленнями.</p>
+      <p>Convey — програма для роботи з електронною поштою, базовою концепцією якої є «спілкування».
+      Програму призначено для стільничного середовища GNOME. Вона надає вам змогу читати, шукати та надсилати
+      електронну пошту. Інтерфейс програми є простим і сучасним.</p>
+      <p>За допомогою можливості «спілкування» ви можете читати усе обговорення певного питання без потреби
+      у пересуванні між його окремими повідомленнями.</p>
       <p>Серед можливостей Convey такі:</p>
       <ul>
         <li>Швидке налаштовування облікового запису електронної пошти</li>
         <li>Показ пов&apos;язаних між собою повідомлень у форматі спілкувань</li>
         <li>Швидкий повнотекстовий пошук за ключовими словами</li>
-        <li>Редактор повідомлень із повноцінною підтримкою створення повідомлень у форматі HTML та звичайному текстовому форматі</li>
+        <li>Редактор повідомлень із повноцінною підтримкою створення повідомлень у форматі HTML та звичайному
+        текстовому форматі</li>
         <li>Сповіщення про нову пошту на стільниці</li>
         <li>Сумісність із GMail, Yahoo! Mail, Outlook.com та іншими серверами IMAP</li>
       </ul>
@@ -614,7 +664,6 @@
       <name>Daniel Elia</name>
       <name xml:lang="fr">Daniel Elia</name>
     </developer>
-    <developer_name>Daniel Elia</developer_name>
     <requires>
       <display_length>360</display_length>
     </requires>
@@ -624,11 +673,11 @@
       <control>pointing</control>
     </recommends>
     <launchable type="desktop-id">net.donnybeelo.Convey.Devel.desktop</launchable>
-    <icon type="cached" width="48" height="48">net.donnybeelo.Convey.Devel.png</icon>
-    <icon type="cached" width="64" height="64">net.donnybeelo.Convey.Devel.png</icon>
-    <icon type="cached" width="64" height="64" scale="2">net.donnybeelo.Convey.Devel.png</icon>
-    <icon type="cached" width="128" height="128">net.donnybeelo.Convey.Devel.png</icon>
-    <icon type="cached" width="128" height="128" scale="2">net.donnybeelo.Convey.Devel.png</icon>
+    <icon type="cached" width="48" height="48">net.donnybeelo.Convey.Devel.jxl</icon>
+    <icon type="cached" width="64" height="64">net.donnybeelo.Convey.Devel.jxl</icon>
+    <icon type="cached" width="64" height="64" scale="2">net.donnybeelo.Convey.Devel.jxl</icon>
+    <icon type="cached" width="128" height="128">net.donnybeelo.Convey.Devel.jxl</icon>
+    <icon type="cached" width="128" height="128" scale="2">net.donnybeelo.Convey.Devel.jxl</icon>
     <icon type="stock">net.donnybeelo.Convey.Devel</icon>
     <url type="homepage">https://gitlab.gnome.org/donnybeelo/convey</url>
     <url type="bugtracker">https://gitlab.gnome.org/donnybeelo/convey/-/work_items</url>
@@ -1148,7 +1197,8 @@
           <ul>
             <li>Icônes de l’application, captures d’écran et couleurs de marque actualisées</li>
             <li>Ajout d’une vue combinée « Toutes les boîtes de réception » couvrant tous les comptes</li>
-            <li>Rouvrir au lancement la dernière boîte de réception consultée, ou une boîte fixe de votre choix</li>
+            <li>Rouvrir au lancement la dernière boîte de réception consultée, ou une boîte fixe de votre
+            choix</li>
             <li>Mémorisation des parties de la liste des dossiers laissées repliées</li>
             <li>Ajout d’un dossier Favoris pour les comptes Microsoft, affichant son nombre total</li>
             <li>Pagination des dossiers volumineux sur les comptes Graph</li>
@@ -1172,7 +1222,8 @@
           <ul>
             <li>Conservation des dossiers des comptes Graph pour les charger hors ligne</li>
             <li>Correction de la navigation imprévisible au clavier dans les dossiers</li>
-            <li>Désélection des conversations avec Échap, désactivation de la sélection automatique dans la Corbeille et les Indésirables</li>
+            <li>Désélection des conversations avec Échap, désactivation de la sélection automatique dans
+            la Corbeille et les Indésirables</li>
             <li>Correction de l’affichage en mode sombre dans certains courriels</li>
             <li>Correction du positionnement du menu contextuel dans le corps du message</li>
             <li>Remplacement de libcanberra et gsound par GStreamer pour les sons de notification</li>
@@ -1295,19 +1346,12 @@
       </ul>
     </description>
     <description>
-      <p>
-      Convey is an email application built around conversations, for
-      the GNOME desktop. It allows you to read, find and send email
-      with a straightforward, modern interface.
-    </p>
-      <p>
-      Conversations allow you to read a complete discussion without
-      having to find and click from message to message.
-    </p>
-      <p>
-      Convey is a fork of Geary, originally developed by the Geary
-      Development Team and the Software Freedom Conservancy.
-    </p>
+      <p>Convey is an email application built around conversations, for the GNOME desktop. It allows
+      you to read, find and send email with a straightforward, modern interface.</p>
+      <p>Conversations allow you to read a complete discussion without having to find and click from
+      message to message.</p>
+      <p>Convey is a fork of Geary, originally developed by the Geary Development Team and the Software
+      Freedom Conservancy.</p>
       <p>Convey’s features include:</p>
       <ul>
         <li>Quick email account setup</li>
@@ -1319,7 +1363,8 @@
       </ul>
     </description>
     <description xml:lang="ca">
-      <p>Les converses us permeten llegir una conversa completa sense haver de buscar i fer clic de missatge en missatge.</p>
+      <p>Les converses us permeten llegir una conversa completa sense haver de buscar i fer clic de missatge
+      en missatge.</p>
       <p>Les característiques de Convey inclouen:</p>
       <ul>
         <li>Configuració ràpida de comptes de correu electrònic</li>
@@ -1331,8 +1376,10 @@
       </ul>
     </description>
     <description xml:lang="cs">
-      <p>Convey je poštovní aplikace pro uživatelské prostředí GNOME, která se soustředí na konverzace jako celek. Umožňuje číst, vyhledávat a odesílat e-maily v přímočarém a moderním prostředí.</p>
-      <p>Díky zaměření na konverzace můžete číst ucelené diskuze bez nutnosti vyhledávat jednotlivé navazující zprávy a klikat na ně.</p>
+      <p>Convey je poštovní aplikace pro uživatelské prostředí GNOME, která se soustředí na konverzace
+      jako celek. Umožňuje číst, vyhledávat a odesílat e-maily v přímočarém a moderním prostředí.</p>
+      <p>Díky zaměření na konverzace můžete číst ucelené diskuze bez nutnosti vyhledávat jednotlivé navazující
+      zprávy a klikat na ně.</p>
       <p>Mezi funkcemi aplikace Convey najdete:</p>
       <ul>
         <li>Rychlé nastavení poštovního účtu</li>
@@ -1344,7 +1391,8 @@
       </ul>
     </description>
     <description xml:lang="da">
-      <p>Convey er et lille e-mailprogram til GNOME-skrivebordet, som er bygget op omkring samtaler. Det lader dig læse, finde og sende e-mail via en enkel, moderne brugerflade.</p>
+      <p>Convey er et lille e-mailprogram til GNOME-skrivebordet, som er bygget op omkring samtaler.
+      Det lader dig læse, finde og sende e-mail via en enkel, moderne brugerflade.</p>
       <p>Samtaler lader dig læse en hel samtale uden at skulle finde hver enkelt besked frem én ad gangen.</p>
       <p>Convey tilbyder:</p>
       <ul>
@@ -1357,8 +1405,10 @@
       </ul>
     </description>
     <description xml:lang="de">
-      <p>Convey ist ein E-Mail-Programm für GNOME mit Fokus auf Konversationen. Es ermöglicht das einfache Lesen, Finden und Schreiben von E-Mails in einer übersichtlichen und modernen Benutzeroberfläche.</p>
-      <p>Konversationen ermöglichen das Lesen eines gesamten Diskussionsstrangs, ohne Nachrichten einzeln suchen zu müssen.</p>
+      <p>Convey ist ein E-Mail-Programm für GNOME mit Fokus auf Konversationen. Es ermöglicht das einfache
+      Lesen, Finden und Schreiben von E-Mails in einer übersichtlichen und modernen Benutzeroberfläche.</p>
+      <p>Konversationen ermöglichen das Lesen eines gesamten Diskussionsstrangs, ohne Nachrichten einzeln
+      suchen zu müssen.</p>
       <p>Funktionen von Convey umfassen:</p>
       <ul>
         <li>Schnelle Konto-Einrichtung</li>
@@ -1370,8 +1420,11 @@
       </ul>
     </description>
     <description xml:lang="el">
-      <p>Το Convey είναι μια εφαρμογή ηλεκτρονικού ταχυδρομείου που βασίζεται σε συνομιλίες για την επιφάνεια εργασίας GNOME. Σας επιτρέπει να διαβάζετε, να βρίσκετε και να στέλνετε μηνύματα ηλεκτρονικού ταχυδρομείου με μια απλή, σύγχρονη διεπαφή.</p>
-      <p>Οι συνομιλίες σάς επιτρέπουν να διαβάσετε μια πλήρη συζήτηση χωρίς να χρειαστεί να βρείτε και να κάνετε κλικ από μήνυμα σε μήνυμα.</p>
+      <p>Το Convey είναι μια εφαρμογή ηλεκτρονικού ταχυδρομείου που βασίζεται σε συνομιλίες για την επιφάνεια
+      εργασίας GNOME. Σας επιτρέπει να διαβάζετε, να βρίσκετε και να στέλνετε μηνύματα ηλεκτρονικού ταχυδρομείου
+      με μια απλή, σύγχρονη διεπαφή.</p>
+      <p>Οι συνομιλίες σάς επιτρέπουν να διαβάσετε μια πλήρη συζήτηση χωρίς να χρειαστεί να βρείτε και
+      να κάνετε κλικ από μήνυμα σε μήνυμα.</p>
       <p>Τα χαρακτηριστικά του Convey περιλαμβάνουν:</p>
       <ul>
         <li>Γρήγορη ρύθμιση λογαριασμού ηλεκτρονικού ταχυδρομείου</li>
@@ -1383,8 +1436,10 @@
       </ul>
     </description>
     <description xml:lang="en-GB">
-      <p>Convey is an email application built around conversations, for the GNOME desktop. It allows you to read, find and send email with a straightforward, modern interface.</p>
-      <p>Conversations allow you to read a complete discussion without having to find and click from message to message.</p>
+      <p>Convey is an email application built around conversations, for the GNOME desktop. It allows
+      you to read, find and send email with a straightforward, modern interface.</p>
+      <p>Conversations allow you to read a complete discussion without having to find and click from
+      message to message.</p>
       <p>Convey’s features include:</p>
       <ul>
         <li>Quick email account setup</li>
@@ -1396,7 +1451,8 @@
       </ul>
     </description>
     <description xml:lang="es">
-      <p>Las conversaciones le permiten leer un hilo completo si tener que buscar y pulsa cada mensaje individual.</p>
+      <p>Las conversaciones le permiten leer un hilo completo si tener que buscar y pulsa cada mensaje
+      individual.</p>
       <p>Entre las características de Convey se incluyen:</p>
       <ul>
         <li>Configuración rápida de la cuenta de correo</li>
@@ -1408,7 +1464,8 @@
       </ul>
     </description>
     <description xml:lang="eu">
-      <p>Berriketak erabilita, eztabaida osoak irakur daitezke mezu batetik hurrengora jauzi egin behar izan gabe.</p>
+      <p>Berriketak erabilita, eztabaida osoak irakur daitezke mezu batetik hurrengora jauzi egin behar
+      izan gabe.</p>
       <p>Convey-ren eginbide nagusiak honakoak dira:</p>
       <ul>
         <li>Posta-kontuen konfigurazio azkarra</li>
@@ -1420,7 +1477,8 @@
       </ul>
     </description>
     <description xml:lang="fa">
-      <p>گیری برنامهٔ رایانامه‌ای ساخته برای میزکار گنوم حول گفت‌وگوست. این برنامه می‌گذارد رایانامه‌ها را با رابطی ساده و نوین خوانده، جسته و بفرستید.</p>
+      <p>گیری برنامهٔ رایانامه‌ای ساخته برای میزکار گنوم حول گفت‌وگوست. این برنامه می‌گذارد رایانامه‌ها
+      را با رابطی ساده و نوین خوانده، جسته و بفرستید.</p>
       <p>گفت‌وگوها می‌گذارد بحثی را بدون نیاز به یافتن و کلیک پیام به پیام بخوانید.</p>
       <p>ویژگی‌های گیری شامل:</p>
       <ul>
@@ -1433,8 +1491,10 @@
       </ul>
     </description>
     <description xml:lang="fi">
-      <p>Convey on keskustelujen ympärille rakennettu sähköpostisovellus Gnome-työpöydälle. Sen avulla voit lukea, etsiä ja lähettää sähköpostia modernin käyttöliittymän kautta.</p>
-      <p>Keskusteluiden avulla voit lukea koko viestiketjun ilman, että joudut napsauttamaan viestistä toiseen itse.</p>
+      <p>Convey on keskustelujen ympärille rakennettu sähköpostisovellus Gnome-työpöydälle. Sen avulla
+      voit lukea, etsiä ja lähettää sähköpostia modernin käyttöliittymän kautta.</p>
+      <p>Keskusteluiden avulla voit lukea koko viestiketjun ilman, että joudut napsauttamaan viestistä
+      toiseen itse.</p>
       <p>Conveyn ominaisuuksiin kuuluu muun muassa:</p>
       <ul>
         <li>Nopea sähköpostitilin asetusten teko</li>
@@ -1446,9 +1506,12 @@
       </ul>
     </description>
     <description xml:lang="fr">
-      <p>Convey est une application de messagerie construite autour de conversations, pour le bureau GNOME. Elle permet de lire, rechercher et envoyer des courriels de façon simple, avec une interface élégante.</p>
+      <p>Convey est une application de messagerie construite autour de conversations, pour le bureau
+      GNOME. Elle permet de lire, rechercher et envoyer des courriels de façon simple, avec une interface
+      élégante.</p>
       <p>Les conversations permettent de lire les échanges sans avoir à naviguer d’un message à un autre.</p>
-      <p>Convey est un fork de Geary, développé à l’origine par l’équipe de développement de Geary et la Software Freedom Conservancy.</p>
+      <p>Convey est un fork de Geary, développé à l’origine par l’équipe de développement de Geary et
+      la Software Freedom Conservancy.</p>
       <p>Convey intègre les fonctionnalités suivantes :</p>
       <ul>
         <li>Configuration rapide du compte de messagerie</li>
@@ -1460,7 +1523,8 @@
       </ul>
     </description>
     <description xml:lang="fur">
-      <p>Lis conversazions ti permetin di lei une discussion complete cence vê di cjatâ e fâ clic di messaç in messaç.</p>
+      <p>Lis conversazions ti permetin di lei une discussion complete cence vê di cjatâ e fâ clic di
+      messaç in messaç.</p>
       <p>Lis funzionalitâts di Convey a includin:</p>
       <ul>
         <li>Configurazion rapide dal account e-mail</li>
@@ -1472,7 +1536,8 @@
       </ul>
     </description>
     <description xml:lang="gl">
-      <p>Convey é unha aplicación de correo-e construída ao redor das conversas, feita para o escritorio GNOME 3. Permítelle ler, buscar e enviar correos de forma rápida e nunha interface moderna.</p>
+      <p>Convey é unha aplicación de correo-e construída ao redor das conversas, feita para o escritorio
+      GNOME 3. Permítelle ler, buscar e enviar correos de forma rápida e nunha interface moderna.</p>
       <p>As conversas permítenlle ler unha discusión completa sen ter que buscar e premer cada mensaxe.</p>
       <p>Entre as características de Convey están:</p>
       <ul>
@@ -1485,7 +1550,8 @@
       </ul>
     </description>
     <description xml:lang="he">
-      <p>‏Convey הוא יישם דוא״ל הבנוי סביב תכתובות, עבור שולחן העבודה GNOME. הוא מאפשר לקרוא, למצוא ולשלוח דוא״ל עם ממשק חדיש ופשוט.</p>
+      <p>‏Convey הוא יישם דוא״ל הבנוי סביב תכתובות, עבור שולחן העבודה GNOME. הוא מאפשר לקרוא, למצוא ולשלוח
+      דוא״ל עם ממשק חדיש ופשוט.</p>
       <p>תכתובות מאפשר לך לקרוא דיון שלם ללא הצורך למצוא וללחוץ מהודעה להודעה.</p>
       <p>תכונות Convey כוללות:</p>
       <ul>
@@ -1498,7 +1564,8 @@
       </ul>
     </description>
     <description xml:lang="hr">
-      <p>Razgovori vam omogućuju čitanje potpune rasprave bez potrebe za pronalaženjem i klikanjem iz poruke u poruku.</p>
+      <p>Razgovori vam omogućuju čitanje potpune rasprave bez potrebe za pronalaženjem i klikanjem iz
+      poruke u poruku.</p>
       <p>Conveyjeve značajke uključuju:</p>
       <ul>
         <li>Brzo podešavanje računa e-pošte</li>
@@ -1510,8 +1577,10 @@
       </ul>
     </description>
     <description xml:lang="hu">
-      <p>A Convey egy e-mail alkalmazás, amely a társalgások köré szerveződik, és a GNOME asztalhoz készült. Segítségével e-maileket olvashat, kereshet és küldhet egy lényegre törő és modern felületen.</p>
-      <p>A társalgások segítségével teljes beszélgetéseket olvashat el anélkül, hogy egyesével végig kellene kattintania a leveleken.</p>
+      <p>A Convey egy e-mail alkalmazás, amely a társalgások köré szerveződik, és a GNOME asztalhoz készült.
+      Segítségével e-maileket olvashat, kereshet és küldhet egy lényegre törő és modern felületen.</p>
+      <p>A társalgások segítségével teljes beszélgetéseket olvashat el anélkül, hogy egyesével végig
+      kellene kattintania a leveleken.</p>
       <p>A Convey néhány funkciója:</p>
       <ul>
         <li>Gyors e-mailfiók beállítás</li>
@@ -1523,8 +1592,10 @@
       </ul>
     </description>
     <description xml:lang="id">
-      <p>Convey adalah aplikasi surel yang dibangun di sekitar percakapan, bagi desktop GNOME. Memungkinkan Anda membaca, mencari, dan mengirim surel dengan antar muka yang modern, mudah.</p>
-      <p>Percakapan memungkinkan Anda membaca diskusi lengkap tanpa perlu mencari dan mengklik dari pesan ke pesan.</p>
+      <p>Convey adalah aplikasi surel yang dibangun di sekitar percakapan, bagi desktop GNOME. Memungkinkan
+      Anda membaca, mencari, dan mengirim surel dengan antar muka yang modern, mudah.</p>
+      <p>Percakapan memungkinkan Anda membaca diskusi lengkap tanpa perlu mencari dan mengklik dari pesan
+      ke pesan.</p>
       <p>Fitur Convey termasuk:</p>
       <ul>
         <li>Penyiapan akun surel cepat</li>
@@ -1536,8 +1607,10 @@
       </ul>
     </description>
     <description xml:lang="it">
-      <p>Convey è un&apos;applicazione di posta elettronica basata sulle conversazioni, per l&apos;ambiente desktop GNOME. Permette di leggere, trovare e inviare email con un&apos;interfaccia semplice e moderna.</p>
-      <p>Le conversazioni permettono di leggere un&apos;intera discussione senza dover cercare e fare clic su ogni messaggio.</p>
+      <p>Convey è un&apos;applicazione di posta elettronica basata sulle conversazioni, per l&apos;ambiente desktop
+      GNOME. Permette di leggere, trovare e inviare email con un&apos;interfaccia semplice e moderna.</p>
+      <p>Le conversazioni permettono di leggere un&apos;intera discussione senza dover cercare e fare clic
+      su ogni messaggio.</p>
       <p>Le funzionalità di Convey comprendono:</p>
       <ul>
         <li>Rapida configurazione dell&apos;account di posta</li>
@@ -1568,8 +1641,10 @@
       </ul>
     </description>
     <description xml:lang="kk-Cyrl">
-      <p>Convey - бұл сөйлесулер негізінде жасалған эл. пошта қолданбасы, GNOME жұмыс үстелі үшін арналған. Оның көмегімен тура, замануи интерфейсін қолданып, эл. поштаны оқу, табу және жіберуге болады.</p>
-      <p>Сөйлесулер көмегімен сіз талқылауды толығымен оқи аласыз, бір хаттан екінші хатқа іздеп, шертуді орындамай-ақ.</p>
+      <p>Convey - бұл сөйлесулер негізінде жасалған эл. пошта қолданбасы, GNOME жұмыс үстелі үшін арналған.
+      Оның көмегімен тура, замануи интерфейсін қолданып, эл. поштаны оқу, табу және жіберуге болады.</p>
+      <p>Сөйлесулер көмегімен сіз талқылауды толығымен оқи аласыз, бір хаттан екінші хатқа іздеп, шертуді
+      орындамай-ақ.</p>
       <p>Convey мүмкіндіктерінің ішінде:</p>
       <ul>
         <li>Эл. пошта тіркелгісін жылдам баптау</li>
@@ -1604,8 +1679,10 @@
       </ul>
     </description>
     <description xml:lang="nl">
-      <p>Convey is een e-mailtoepassing die draait om gesprekken, voor de GNOME-bureaubladomgeving. Via de duidelijke, moderne interface kunt u e-mails lezen, zoeken en verzenden.</p>
-      <p>Met gesprekken kunt u een volledige discussie lezen zonder te hoeven zoeken of van bericht naar bericht te hoeven klikken.</p>
+      <p>Convey is een e-mailtoepassing die draait om gesprekken, voor de GNOME-bureaubladomgeving. Via
+      de duidelijke, moderne interface kunt u e-mails lezen, zoeken en verzenden.</p>
+      <p>Met gesprekken kunt u een volledige discussie lezen zonder te hoeven zoeken of van bericht naar
+      bericht te hoeven klikken.</p>
       <p>Functies van Convey zijn:</p>
       <ul>
         <li>Snel instellen van e-mailaccount</li>
@@ -1617,8 +1694,10 @@
       </ul>
     </description>
     <description xml:lang="pl">
-      <p>Convey to nowoczesny klient poczty dla środowiska GNOME zbudowany wokół wątków. Umożliwia czytanie, wyszukiwanie i wysyłanie wiadomości za pomocą prostego, nowoczesnego interfejsu.</p>
-      <p>Wątki umożliwiają czytanie pełnych dyskusji bez potrzeby wyszukiwania i klikania poszczególnych wiadomości.</p>
+      <p>Convey to nowoczesny klient poczty dla środowiska GNOME zbudowany wokół wątków. Umożliwia czytanie,
+      wyszukiwanie i wysyłanie wiadomości za pomocą prostego, nowoczesnego interfejsu.</p>
+      <p>Wątki umożliwiają czytanie pełnych dyskusji bez potrzeby wyszukiwania i klikania poszczególnych
+      wiadomości.</p>
       <p>Funkcje programu Convey:</p>
       <ul>
         <li>Szybkie ustawianie konta poczty</li>
@@ -1630,8 +1709,11 @@
       </ul>
     </description>
     <description xml:lang="pt">
-      <p>O Convey é uma aplicação de correio eletrónico criada em torno de conversas, para o ambiente de trabalho GNOME. Permite-lhe ler, encontrar e enviar correio eletrónico com uma interface simples e moderna.</p>
-      <p>As Conversas permitem-lhe ler uma discussão inteira sem ter de encontrar todas as mensagens e navegar entre elas.</p>
+      <p>O Convey é uma aplicação de correio eletrónico criada em torno de conversas, para o ambiente
+      de trabalho GNOME. Permite-lhe ler, encontrar e enviar correio eletrónico com uma interface simples
+      e moderna.</p>
+      <p>As Conversas permitem-lhe ler uma discussão inteira sem ter de encontrar todas as mensagens
+      e navegar entre elas.</p>
       <p>As funcionalidades do Convey incluem:</p>
       <ul>
         <li>Configuração rápida de contas de correio eletrónico</li>
@@ -1643,8 +1725,10 @@
       </ul>
     </description>
     <description xml:lang="pt-BR">
-      <p>Convey é um aplicativo de e-mail construído em conversas, para o ambiente do GNOME. Ele permite que você leia, localize e envie e-mail com uma interface simples e moderna.</p>
-      <p>As conversas permitem que você leia uma discussão completa sem ter que procurar e clicar de mensagem em mensagem.</p>
+      <p>Convey é um aplicativo de e-mail construído em conversas, para o ambiente do GNOME. Ele permite
+      que você leia, localize e envie e-mail com uma interface simples e moderna.</p>
+      <p>As conversas permitem que você leia uma discussão completa sem ter que procurar e clicar de
+      mensagem em mensagem.</p>
       <p>Os recursos do Convey incluem:</p>
       <ul>
         <li>Configuração rápida de conta de e-mail</li>
@@ -1656,8 +1740,10 @@
       </ul>
     </description>
     <description xml:lang="ro">
-      <p>Convey este o aplicație de e-mail construită în jurul conversațiilor, pentru desktopul GNOME. Vă permite să citiți, să găsiți și să trimiteți e-mailuri cu o interfață simplă și modernă.</p>
-      <p>Conversațiile vă permit să citiți o discuție completă fără a trebui să căutați și să navigați de la mesaj la mesaj.</p>
+      <p>Convey este o aplicație de e-mail construită în jurul conversațiilor, pentru desktopul GNOME.
+      Vă permite să citiți, să găsiți și să trimiteți e-mailuri cu o interfață simplă și modernă.</p>
+      <p>Conversațiile vă permit să citiți o discuție completă fără a trebui să căutați și să navigați
+      de la mesaj la mesaj.</p>
       <p>Funcționalitățile lui Convey includ:</p>
       <ul>
         <li>Configurare rapidă a contului de email</li>
@@ -1669,8 +1755,10 @@
       </ul>
     </description>
     <description xml:lang="ru">
-      <p>Convey — приложение эл. почты для рабочего стола GNOME, построенное по принципу обмена сообщениями — беседами. Позволяет читать, находить и отправлять эл. почту с простым, современным интерфейсом.</p>
-      <p>Беседы позволяют читать переписку целиком без необходимости искать и переходить от сообщения к сообщению.</p>
+      <p>Convey — приложение эл. почты для рабочего стола GNOME, построенное по принципу обмена сообщениями
+      — беседами. Позволяет читать, находить и отправлять эл. почту с простым, современным интерфейсом.</p>
+      <p>Беседы позволяют читать переписку целиком без необходимости искать и переходить от сообщения
+      к сообщению.</p>
       <p>К функциям Convey относятся:</p>
       <ul>
         <li>Быстрая настройка учётной записи эл. почты</li>
@@ -1682,7 +1770,8 @@
       </ul>
     </description>
     <description xml:lang="sk">
-      <p>Rozhovory vám umožňujú prečítať kompletnú diskusiu bez nutnosti vyhľadania a klikania zo správy na správu.</p>
+      <p>Rozhovory vám umožňujú prečítať kompletnú diskusiu bez nutnosti vyhľadania a klikania zo správy
+      na správu.</p>
       <p>Funkcie aplikácie Convey zahŕňajú:</p>
       <ul>
         <li>Rýchle nastavenie emailového účtu</li>
@@ -1694,7 +1783,8 @@
       </ul>
     </description>
     <description xml:lang="sl">
-      <p>Program Convey je odjemalec elektronske pošte za namizje GNOME, zasnovan za napredno zlaganja pogovorov. Omogoča branje, iskanje in pošiljanje sporočil v preglednem modernem vmesniku.</p>
+      <p>Program Convey je odjemalec elektronske pošte za namizje GNOME, zasnovan za napredno zlaganja
+      pogovorov. Omogoča branje, iskanje in pošiljanje sporočil v preglednem modernem vmesniku.</p>
       <p>Sistem pogovorov omogoča branje niza sporočil brez odvečnega klikanja med sporočili.</p>
       <p>Program Convey omogoča:</p>
       <ul>
@@ -1707,8 +1797,10 @@
       </ul>
     </description>
     <description xml:lang="sr-Cyrl">
-      <p>Гери је програм за е-пошту заснован на разговорима, намењен Гномовој радној површи. Омогућава вам да читате, проналазите и шаљете е-пошту кроз једноставно, савремено прочеље.</p>
-      <p>Преписке вам омогућавају да прочитате читав разговор а да не морате да тражите и кликате од поруке до поруке.</p>
+      <p>Гери је програм за е-пошту заснован на разговорима, намењен Гномовој радној површи. Омогућава
+      вам да читате, проналазите и шаљете е-пошту кроз једноставно, савремено прочеље.</p>
+      <p>Преписке вам омогућавају да прочитате читав разговор а да не морате да тражите и кликате од
+      поруке до поруке.</p>
       <p>У Геријеве функције спадају:</p>
       <ul>
         <li>Брзо подешавање налога е-поште</li>
@@ -1720,7 +1812,8 @@
       </ul>
     </description>
     <description xml:lang="sr-Latn">
-      <p>Razgovori vam omogućavaju da pročitate čitav razgovor a da ne morate da tražite i klikate od poruke do poruke.</p>
+      <p>Razgovori vam omogućavaju da pročitate čitav razgovor a da ne morate da tražite i klikate od
+      poruke do poruke.</p>
       <p>U Gerijeve funkcije spadaju:</p>
       <ul>
         <li>Brzo podešavanje naloga e-pošte</li>
@@ -1732,8 +1825,10 @@
       </ul>
     </description>
     <description xml:lang="sv">
-      <p>Convey är ett e-postprogram byggt kring konversationer för GNOME-skrivbordet. Det låter dig läsa, söka och sända e-post med ett enkelt modernt gränssnitt.</p>
-      <p>Konversationer låter dig läsa en fullständig diskussion utan att behöva hitta och klicka från meddelande till meddelande.</p>
+      <p>Convey är ett e-postprogram byggt kring konversationer för GNOME-skrivbordet. Det låter dig
+      läsa, söka och sända e-post med ett enkelt modernt gränssnitt.</p>
+      <p>Konversationer låter dig läsa en fullständig diskussion utan att behöva hitta och klicka från
+      meddelande till meddelande.</p>
       <p>Conveys egenskaper omfattar:</p>
       <ul>
         <li>Snabb inställning av e-postkonto</li>
@@ -1745,8 +1840,10 @@
       </ul>
     </description>
     <description xml:lang="tr">
-      <p>Convey, GNOME masaüstü için konuşmalar etrafında inşa edilmiş bir e-posta uygulamasıdır. Dolambaçsız çağdaş bir arayüzle e-posta okumanızı, bulmanızı ve göndermenizi sağlar.</p>
-      <p>Konuşmalar, arayıp bulmanızı ve iletiden iletiye tıklamanızı gerektirmeden tüm tartışmayı okumanızı sağlar.</p>
+      <p>Convey, GNOME masaüstü için konuşmalar etrafında inşa edilmiş bir e-posta uygulamasıdır. Dolambaçsız
+      çağdaş bir arayüzle e-posta okumanızı, bulmanızı ve göndermenizi sağlar.</p>
+      <p>Konuşmalar, arayıp bulmanızı ve iletiden iletiye tıklamanızı gerektirmeden tüm tartışmayı okumanızı
+      sağlar.</p>
       <p>Convey’nin özellikleri şunlardır:</p>
       <ul>
         <li>Hızlı e-posta hesabı kurulumu</li>
@@ -1758,14 +1855,18 @@
       </ul>
     </description>
     <description xml:lang="uk">
-      <p>Convey — програма для роботи з електронною поштою, базовою концепцією якої є «спілкування». Програму призначено для стільничного середовища GNOME. Вона надає вам змогу читати, шукати та надсилати електронну пошту. Інтерфейс програми є простим і сучасним.</p>
-      <p>За допомогою можливості «спілкування» ви можете читати усе обговорення певного питання без потреби у пересуванні між його окремими повідомленнями.</p>
+      <p>Convey — програма для роботи з електронною поштою, базовою концепцією якої є «спілкування».
+      Програму призначено для стільничного середовища GNOME. Вона надає вам змогу читати, шукати та надсилати
+      електронну пошту. Інтерфейс програми є простим і сучасним.</p>
+      <p>За допомогою можливості «спілкування» ви можете читати усе обговорення певного питання без потреби
+      у пересуванні між його окремими повідомленнями.</p>
       <p>Серед можливостей Convey такі:</p>
       <ul>
         <li>Швидке налаштовування облікового запису електронної пошти</li>
         <li>Показ пов&apos;язаних між собою повідомлень у форматі спілкувань</li>
         <li>Швидкий повнотекстовий пошук за ключовими словами</li>
-        <li>Редактор повідомлень із повноцінною підтримкою створення повідомлень у форматі HTML та звичайному текстовому форматі</li>
+        <li>Редактор повідомлень із повноцінною підтримкою створення повідомлень у форматі HTML та звичайному
+        текстовому форматі</li>
         <li>Сповіщення про нову пошту на стільниці</li>
         <li>Сумісність із GMail, Yahoo! Mail, Outlook.com та іншими серверами IMAP</li>
       </ul>
@@ -1800,7 +1901,6 @@
       <name>Daniel Elia</name>
       <name xml:lang="fr">Daniel Elia</name>
     </developer>
-    <developer_name>Daniel Elia</developer_name>
     <requires>
       <display_length>360</display_length>
     </requires>
@@ -2334,7 +2434,8 @@
           <ul>
             <li>Icônes de l’application, captures d’écran et couleurs de marque actualisées</li>
             <li>Ajout d’une vue combinée « Toutes les boîtes de réception » couvrant tous les comptes</li>
-            <li>Rouvrir au lancement la dernière boîte de réception consultée, ou une boîte fixe de votre choix</li>
+            <li>Rouvrir au lancement la dernière boîte de réception consultée, ou une boîte fixe de votre
+            choix</li>
             <li>Mémorisation des parties de la liste des dossiers laissées repliées</li>
             <li>Ajout d’un dossier Favoris pour les comptes Microsoft, affichant son nombre total</li>
             <li>Pagination des dossiers volumineux sur les comptes Graph</li>
@@ -2358,7 +2459,8 @@
           <ul>
             <li>Conservation des dossiers des comptes Graph pour les charger hors ligne</li>
             <li>Correction de la navigation imprévisible au clavier dans les dossiers</li>
-            <li>Désélection des conversations avec Échap, désactivation de la sélection automatique dans la Corbeille et les Indésirables</li>
+            <li>Désélection des conversations avec Échap, désactivation de la sélection automatique dans
+            la Corbeille et les Indésirables</li>
             <li>Correction de l’affichage en mode sombre dans certains courriels</li>
             <li>Correction du positionnement du menu contextuel dans le corps du message</li>
             <li>Remplacement de libcanberra et gsound par GStreamer pour les sons de notification</li>
