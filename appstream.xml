@@ -2531,6 +2531,7 @@
       <mediatype>x-scheme-handler/slack</mediatype>
     </provides>
     <releases>
+      <release type="stable" version="1.0.3" timestamp="1798416000"/>
       <release type="stable" version="1.0.2" timestamp="1794528000"/>
       <release type="stable" version="1.0.1" timestamp="1794441600"/>
       <release type="stable" version="1.0.0" timestamp="1794441600"/>
