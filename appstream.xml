@@ -1212,6 +1212,58 @@
       <color type="primary" scheme_preference="dark">#804400</color>
     </branding>
     <releases>
+      <release type="stable" version="51.1" timestamp="1798675200">
+        <description>
+          <p>Features:</p>
+          <ul>
+            <li>Emails fit the width of the viewer, and can be zoomed or pinch-zoomed beyond that</li>
+            <li>Message zoom follows the desktop&apos;s document font size</li>
+            <li>Next and previous match buttons in Find in Conversation</li>
+            <li>A bottom bar with actions when selecting conversations</li>
+            <li>Mark as Not Junk in the conversation menu</li>
+            <li>Move, archive and delete messages straight from search results</li>
+            <li>Open in Window in the message menu</li>
+            <li>Recipients are tucked into a details popover</li>
+            <li>Show quoted text in the composer with a toggle</li>
+            <li>Add accounts from GNOME Online Accounts within Manage Accounts</li>
+            <li>The conversation subject can be selected and copied</li>
+            <li>Right-click message headers for their menu</li>
+            <li>Ask before attaching files requested by mailto: links</li>
+            <li>Keep decrypted PGP subjects in the keyring</li>
+            <li>Use the host&apos;s ~/.gnupg in the Flatpak, with narrower home folder access</li>
+          </ul>
+          <p>Bug fixes:</p>
+          <ul>
+            <li>Fix memory growing each time a conversation is opened</li>
+            <li>Fix folders showing another folder&apos;s unread count</li>
+            <li>Fix manual account setup missing the sending server&apos;s details</li>
+            <li>Fix the window going blank with Large Text and a resized sidebar</li>
+            <li>Fix repeated certificate trust prompts for S/MIME signed email</li>
+            <li>Fix &quot;No Conversations Found&quot; showing under new mail</li>
+            <li>Fix &quot;Copy to folder&quot; freezing the app</li>
+            <li>Fix single-key shortcuts</li>
+            <li>Show very long emails in full</li>
+            <li>Send queued email before quitting, including mail stuck in the Outbox</li>
+            <li>Retry moving email when Gmail rejects the copy</li>
+            <li>Show only the actions that apply in the conversation menus</li>
+            <li>Ctrl+click selects only the clicked conversation</li>
+            <li>Fix Shift+arrow selections starting from the wrong conversation after deleting</li>
+            <li>Close the inline composer when switching conversations</li>
+            <li>Return to the previous conversation when the composer closes</li>
+            <li>Only save drafts when the addresses entered are valid</li>
+            <li>Fix duplicate and lost drafts</li>
+            <li>Stop quoted HTML from breaking out of the composer quote</li>
+            <li>Fix the Insert Emoji shortcut in the composer</li>
+            <li>Stop some emails from growing forever</li>
+            <li>Keep the reading position when the viewer is resized</li>
+            <li>Fix the conversation list overflowing narrow windows</li>
+            <li>Fix the Starred folder</li>
+            <li>Clearer unread count badges</li>
+            <li>Wrap long text in info bars</li>
+            <li>Make clear that declining an untrusted certificate is temporary</li>
+          </ul>
+        </description>
+      </release>
       <release type="stable" version="51.0" timestamp="1792627200">
         <description>
           <p>Features:</p>
@@ -1287,33 +1339,6 @@
             <li>Mémorisation des parties de la liste des dossiers laissées repliées</li>
             <li>Ajout d’un dossier Favoris pour les comptes Microsoft, affichant son nombre total</li>
             <li>Pagination des dossiers volumineux sur les comptes Graph</li>
-          </ul>
-        </description>
-      </release>
-      <release type="stable" version="50.1" timestamp="1789084800">
-        <description>
-          <ul>
-            <li>Persist folders from Graph accounts so they load offline</li>
-            <li>Fix unpredictable folder keyboard navigation</li>
-            <li>Deselect conversations on Escape, disable autoselect in Trash and Junk</li>
-            <li>Fix dark mode rendering in certain emails</li>
-            <li>Fix context menu positioning in the message body</li>
-            <li>Replace libcanberra and gsound with GStreamer for notification sounds</li>
-            <li>Drop the unused libspelling dependency</li>
-            <li>Numerous user interface and styling fixes</li>
-          </ul>
-        </description>
-        <description xml:lang="fr">
-          <ul>
-            <li>Conservation des dossiers des comptes Graph pour les charger hors ligne</li>
-            <li>Correction de la navigation imprévisible au clavier dans les dossiers</li>
-            <li>Désélection des conversations avec Échap, désactivation de la sélection automatique dans
-            la Corbeille et les Indésirables</li>
-            <li>Correction de l’affichage en mode sombre dans certains courriels</li>
-            <li>Correction du positionnement du menu contextuel dans le corps du message</li>
-            <li>Remplacement de libcanberra et gsound par GStreamer pour les sons de notification</li>
-            <li>Suppression de la dépendance inutilisée à libspelling</li>
-            <li>De nombreuses corrections de l’interface et du style</li>
           </ul>
         </description>
       </release>
@@ -2534,6 +2559,58 @@
       <color type="primary" scheme_preference="dark">#804400</color>
     </branding>
     <releases>
+      <release type="stable" version="51.1" timestamp="1798675200">
+        <description>
+          <p>Features:</p>
+          <ul>
+            <li>Emails fit the width of the viewer, and can be zoomed or pinch-zoomed beyond that</li>
+            <li>Message zoom follows the desktop&apos;s document font size</li>
+            <li>Next and previous match buttons in Find in Conversation</li>
+            <li>A bottom bar with actions when selecting conversations</li>
+            <li>Mark as Not Junk in the conversation menu</li>
+            <li>Move, archive and delete messages straight from search results</li>
+            <li>Open in Window in the message menu</li>
+            <li>Recipients are tucked into a details popover</li>
+            <li>Show quoted text in the composer with a toggle</li>
+            <li>Add accounts from GNOME Online Accounts within Manage Accounts</li>
+            <li>The conversation subject can be selected and copied</li>
+            <li>Right-click message headers for their menu</li>
+            <li>Ask before attaching files requested by mailto: links</li>
+            <li>Keep decrypted PGP subjects in the keyring</li>
+            <li>Use the host&apos;s ~/.gnupg in the Flatpak, with narrower home folder access</li>
+          </ul>
+          <p>Bug fixes:</p>
+          <ul>
+            <li>Fix memory growing each time a conversation is opened</li>
+            <li>Fix folders showing another folder&apos;s unread count</li>
+            <li>Fix manual account setup missing the sending server&apos;s details</li>
+            <li>Fix the window going blank with Large Text and a resized sidebar</li>
+            <li>Fix repeated certificate trust prompts for S/MIME signed email</li>
+            <li>Fix &quot;No Conversations Found&quot; showing under new mail</li>
+            <li>Fix &quot;Copy to folder&quot; freezing the app</li>
+            <li>Fix single-key shortcuts</li>
+            <li>Show very long emails in full</li>
+            <li>Send queued email before quitting, including mail stuck in the Outbox</li>
+            <li>Retry moving email when Gmail rejects the copy</li>
+            <li>Show only the actions that apply in the conversation menus</li>
+            <li>Ctrl+click selects only the clicked conversation</li>
+            <li>Fix Shift+arrow selections starting from the wrong conversation after deleting</li>
+            <li>Close the inline composer when switching conversations</li>
+            <li>Return to the previous conversation when the composer closes</li>
+            <li>Only save drafts when the addresses entered are valid</li>
+            <li>Fix duplicate and lost drafts</li>
+            <li>Stop quoted HTML from breaking out of the composer quote</li>
+            <li>Fix the Insert Emoji shortcut in the composer</li>
+            <li>Stop some emails from growing forever</li>
+            <li>Keep the reading position when the viewer is resized</li>
+            <li>Fix the conversation list overflowing narrow windows</li>
+            <li>Fix the Starred folder</li>
+            <li>Clearer unread count badges</li>
+            <li>Wrap long text in info bars</li>
+            <li>Make clear that declining an untrusted certificate is temporary</li>
+          </ul>
+        </description>
+      </release>
       <release type="stable" version="51.0" timestamp="1792627200">
         <description>
           <p>Features:</p>
@@ -2609,33 +2686,6 @@
             <li>Mémorisation des parties de la liste des dossiers laissées repliées</li>
             <li>Ajout d’un dossier Favoris pour les comptes Microsoft, affichant son nombre total</li>
             <li>Pagination des dossiers volumineux sur les comptes Graph</li>
-          </ul>
-        </description>
-      </release>
-      <release type="stable" version="50.1" timestamp="1789084800">
-        <description>
-          <ul>
-            <li>Persist folders from Graph accounts so they load offline</li>
-            <li>Fix unpredictable folder keyboard navigation</li>
-            <li>Deselect conversations on Escape, disable autoselect in Trash and Junk</li>
-            <li>Fix dark mode rendering in certain emails</li>
-            <li>Fix context menu positioning in the message body</li>
-            <li>Replace libcanberra and gsound with GStreamer for notification sounds</li>
-            <li>Drop the unused libspelling dependency</li>
-            <li>Numerous user interface and styling fixes</li>
-          </ul>
-        </description>
-        <description xml:lang="fr">
-          <ul>
-            <li>Conservation des dossiers des comptes Graph pour les charger hors ligne</li>
-            <li>Correction de la navigation imprévisible au clavier dans les dossiers</li>
-            <li>Désélection des conversations avec Échap, désactivation de la sélection automatique dans
-            la Corbeille et les Indésirables</li>
-            <li>Correction de l’affichage en mode sombre dans certains courriels</li>
-            <li>Correction du positionnement du menu contextuel dans le corps du message</li>
-            <li>Remplacement de libcanberra et gsound par GStreamer pour les sons de notification</li>
-            <li>Suppression de la dépendance inutilisée à libspelling</li>
-            <li>De nombreuses corrections de l’interface et du style</li>
           </ul>
         </description>
       </release>
