@@ -740,7 +740,7 @@
       <screenshot type="default">
         <caption>Convey showing an inbox of conversations</caption>
         <caption xml:lang="fr">Convey affichant une boîte de réception de conversations</caption>
-        <image type="source" width="2000" height="1400">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1/desktop/screenshots/main-window.png</image>
+        <image type="source" width="2000" height="1400">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1-1/desktop/screenshots/main-window.png</image>
       </screenshot>
       <screenshot>
         <caption xml:lang="be-Cyrl">Convey адлюстроўвае гутарку</caption>
@@ -779,7 +779,7 @@
         <caption xml:lang="uk">Спілкування у вікні Convey</caption>
         <caption xml:lang="zh-Hans-CN">Convey 正在展示一个会话</caption>
         <caption xml:lang="zh-Hant-TW">Convey 在展示對話</caption>
-        <image type="source" width="1600" height="1200">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1/desktop/screenshots/conversation.png</image>
+        <image type="source" width="1600" height="1200">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1-1/desktop/screenshots/conversation.png</image>
       </screenshot>
       <screenshot>
         <caption xml:lang="be-Cyrl">Convey адлюстроўвае фарматаваны тэкст рэдактара</caption>
@@ -818,7 +818,11 @@
         <caption xml:lang="uk">Редактор форматованого тексту у Convey</caption>
         <caption xml:lang="zh-Hans-CN">Convey 正在显示富文本编辑器</caption>
         <caption xml:lang="zh-Hant-TW">Convey 的富文字編撰器</caption>
-        <image type="source" width="1200" height="1400">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1/desktop/screenshots/composer.png</image>
+        <image type="source" width="1200" height="1400">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1-1/desktop/screenshots/composer.png</image>
+      </screenshot>
+      <screenshot>
+        <caption>Convey showing an inbox on a phone</caption>
+        <image type="source" width="800" height="1400">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1-1/desktop/screenshots/mobile.png</image>
       </screenshot>
     </screenshots>
     <keywords>
@@ -1212,6 +1216,27 @@
       <color type="primary" scheme_preference="dark">#804400</color>
     </branding>
     <releases>
+      <release type="stable" version="51.1-1" timestamp="1798675200">
+        <description>
+          <p>Features:</p>
+          <ul>
+            <li>Show all three panes in narrower windows</li>
+            <li>The conversation list is wider by default and resizes with the window</li>
+            <li>A short divider between the conversation list and viewer headers</li>
+            <li>On phones, the compose button floats in the corner and the mailbox title sits below the
+            header bar</li>
+          </ul>
+          <p>Bug fixes:</p>
+          <ul>
+            <li>Fix the composer not fitting on phones, and let it scroll</li>
+            <li>Fix the composer header not fitting at larger text sizes</li>
+            <li>Fix a crash replying to a message without recipients on phones</li>
+            <li>Hide the reply bar while composing</li>
+            <li>Return to the conversation list after closing the composer on phones</li>
+            <li>Fix a rare error when disconnecting after sending email</li>
+          </ul>
+        </description>
+      </release>
       <release type="stable" version="51.1" timestamp="1798675200">
         <description>
           <p>Features:</p>
@@ -1316,29 +1341,6 @@
             <li>Afficher les dossiers imbriqués sur les comptes Microsoft</li>
             <li>Créer des sous-dossiers depuis le menu contextuel de la liste des dossiers dans l’application</li>
             <li>Ouvrir directement les Comptes en ligne GNOME lors de l’ajout d’un compte</li>
-          </ul>
-        </description>
-      </release>
-      <release type="stable" version="50.2" timestamp="1789516800">
-        <description>
-          <ul>
-            <li>Refreshed application icons, screenshots and branding colours</li>
-            <li>Add a combined &quot;All Inboxes&quot; view spanning every account</li>
-            <li>Reopen the inbox last viewed at launch, or a fixed one of your choosing</li>
-            <li>Remember which parts of the folder list were left collapsed</li>
-            <li>Add a Starred folder for Microsoft accounts, showing its total count</li>
-            <li>Page through large folders on Graph accounts</li>
-          </ul>
-        </description>
-        <description xml:lang="fr">
-          <ul>
-            <li>Icônes de l’application, captures d’écran et couleurs de marque actualisées</li>
-            <li>Ajout d’une vue combinée « Toutes les boîtes de réception » couvrant tous les comptes</li>
-            <li>Rouvrir au lancement la dernière boîte de réception consultée, ou une boîte fixe de votre
-            choix</li>
-            <li>Mémorisation des parties de la liste des dossiers laissées repliées</li>
-            <li>Ajout d’un dossier Favoris pour les comptes Microsoft, affichant son nombre total</li>
-            <li>Pagination des dossiers volumineux sur les comptes Graph</li>
           </ul>
         </description>
       </release>
@@ -2087,7 +2089,7 @@
       <screenshot type="default">
         <caption>Convey showing an inbox of conversations</caption>
         <caption xml:lang="fr">Convey affichant une boîte de réception de conversations</caption>
-        <image type="source" width="2000" height="1400">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1/desktop/screenshots/main-window.png</image>
+        <image type="source" width="2000" height="1400">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1-1/desktop/screenshots/main-window.png</image>
       </screenshot>
       <screenshot>
         <caption xml:lang="be-Cyrl">Convey адлюстроўвае гутарку</caption>
@@ -2126,7 +2128,7 @@
         <caption xml:lang="uk">Спілкування у вікні Convey</caption>
         <caption xml:lang="zh-Hans-CN">Convey 正在展示一个会话</caption>
         <caption xml:lang="zh-Hant-TW">Convey 在展示對話</caption>
-        <image type="source" width="1600" height="1200">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1/desktop/screenshots/conversation.png</image>
+        <image type="source" width="1600" height="1200">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1-1/desktop/screenshots/conversation.png</image>
       </screenshot>
       <screenshot>
         <caption xml:lang="be-Cyrl">Convey адлюстроўвае фарматаваны тэкст рэдактара</caption>
@@ -2165,7 +2167,11 @@
         <caption xml:lang="uk">Редактор форматованого тексту у Convey</caption>
         <caption xml:lang="zh-Hans-CN">Convey 正在显示富文本编辑器</caption>
         <caption xml:lang="zh-Hant-TW">Convey 的富文字編撰器</caption>
-        <image type="source" width="1200" height="1400">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1/desktop/screenshots/composer.png</image>
+        <image type="source" width="1200" height="1400">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1-1/desktop/screenshots/composer.png</image>
+      </screenshot>
+      <screenshot>
+        <caption>Convey showing an inbox on a phone</caption>
+        <image type="source" width="800" height="1400">https://gitlab.gnome.org/donnybeelo/convey/-/raw/51.1-1/desktop/screenshots/mobile.png</image>
       </screenshot>
     </screenshots>
     <keywords>
@@ -2559,6 +2565,27 @@
       <color type="primary" scheme_preference="dark">#804400</color>
     </branding>
     <releases>
+      <release type="stable" version="51.1-1" timestamp="1798675200">
+        <description>
+          <p>Features:</p>
+          <ul>
+            <li>Show all three panes in narrower windows</li>
+            <li>The conversation list is wider by default and resizes with the window</li>
+            <li>A short divider between the conversation list and viewer headers</li>
+            <li>On phones, the compose button floats in the corner and the mailbox title sits below the
+            header bar</li>
+          </ul>
+          <p>Bug fixes:</p>
+          <ul>
+            <li>Fix the composer not fitting on phones, and let it scroll</li>
+            <li>Fix the composer header not fitting at larger text sizes</li>
+            <li>Fix a crash replying to a message without recipients on phones</li>
+            <li>Hide the reply bar while composing</li>
+            <li>Return to the conversation list after closing the composer on phones</li>
+            <li>Fix a rare error when disconnecting after sending email</li>
+          </ul>
+        </description>
+      </release>
       <release type="stable" version="51.1" timestamp="1798675200">
         <description>
           <p>Features:</p>
@@ -2663,29 +2690,6 @@
             <li>Afficher les dossiers imbriqués sur les comptes Microsoft</li>
             <li>Créer des sous-dossiers depuis le menu contextuel de la liste des dossiers dans l’application</li>
             <li>Ouvrir directement les Comptes en ligne GNOME lors de l’ajout d’un compte</li>
-          </ul>
-        </description>
-      </release>
-      <release type="stable" version="50.2" timestamp="1789516800">
-        <description>
-          <ul>
-            <li>Refreshed application icons, screenshots and branding colours</li>
-            <li>Add a combined &quot;All Inboxes&quot; view spanning every account</li>
-            <li>Reopen the inbox last viewed at launch, or a fixed one of your choosing</li>
-            <li>Remember which parts of the folder list were left collapsed</li>
-            <li>Add a Starred folder for Microsoft accounts, showing its total count</li>
-            <li>Page through large folders on Graph accounts</li>
-          </ul>
-        </description>
-        <description xml:lang="fr">
-          <ul>
-            <li>Icônes de l’application, captures d’écran et couleurs de marque actualisées</li>
-            <li>Ajout d’une vue combinée « Toutes les boîtes de réception » couvrant tous les comptes</li>
-            <li>Rouvrir au lancement la dernière boîte de réception consultée, ou une boîte fixe de votre
-            choix</li>
-            <li>Mémorisation des parties de la liste des dossiers laissées repliées</li>
-            <li>Ajout d’un dossier Favoris pour les comptes Microsoft, affichant son nombre total</li>
-            <li>Pagination des dossiers volumineux sur les comptes Graph</li>
           </ul>
         </description>
       </release>
